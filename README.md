@@ -12,10 +12,11 @@ Tenho interesse em desenvolvimento de software e análise de dados, e venho cons
 - Bancos de dados: MySQL, PostgreSQL, MongoDB e SQLite
 - Ferramentas: Git, GitHub e Microsoft Excel avançado
 
-## Projetos acadêmicos
+## Projetos em destaque
 
-- Consult Tech — projeto acadêmico desenvolvido no Senac: https://github.com/ConcertTechSenac/Back-end
-- Gerenciador de Biblioteca Pessoal — projeto de Qualidade de Software: https://github.com/FlavioADS/Gerenciador-deBiblioteca-Pessoal
+- **Nexum** — front-end em JavaScript de projeto acadêmico desenvolvido no Senac: https://github.com/Nexum-PI/Nexus-front-end
+- **Gerenciador de Biblioteca Pessoal** — projeto de Qualidade de Software: https://github.com/FlavioADS/Gerenciador-de-Biblioteca-Pessoal
+- **Concert Tech** — back-end de projeto acadêmico desenvolvido no Senac: https://github.com/ConcertTechSenac/Back-end
 
 ## Formação
 
