@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou o Victor Rocha de Oliveira 👋
 
-<!--
-**victor-rocha-de-oliveira/victor-rocha-de-oliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário Senac, em São Paulo, e estou em busca de uma oportunidade de estágio na área de tecnologia.
 
-Here are some ideas to get you started:
+Tenho interesse em desenvolvimento de software e análise de dados, e venho construindo minha base com projetos acadêmicos e cursos práticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- Linguagens: Java e JavaScript
+- Back-end: Node.js e Spring Boot
+- Mobile: React Native
+- Bancos de dados: MySQL, PostgreSQL, MongoDB e SQLite
+- Ferramentas: Git, GitHub e Microsoft Excel avançado
+
+## Projetos acadêmicos
+
+- Consult Tech — projeto acadêmico desenvolvido no Senac: https://github.com/ConcertTechSenac/Back-end
+- Gerenciador de Biblioteca Pessoal — projeto de Qualidade de Software: https://github.com/FlavioADS/Gerenciador-deBiblioteca-Pessoal
+
+## Formação
+
+- Análise e Desenvolvimento de Sistemas — Centro Universitário Senac (2024–2026)
+- Cursos Alura: Java e orientação a objetos, lógica de programação com JavaScript e SQLite/SQL
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/victorrocha-ads/
+- E-mail: victorrochadeoliveira37@gmail.com
